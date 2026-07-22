@@ -1,0 +1,10 @@
+streamlit>=1.38
+yfinance
+lightgbm
+scikit-learn
+joblib
+plotly
+pandas
+numpy
+matplotlib
+seaborn
